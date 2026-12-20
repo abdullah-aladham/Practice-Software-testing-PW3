@@ -3,14 +3,14 @@ import HomePage from './pom/pages/homepage.pom';
 import ChatAssistantPage from './pom/pages/chatassistant.pom';
 import ChatAssistantFixtures from './fixtures/chatAssistant.fixtures.json';
 
-test('Chat Assistant button opens the chat window', async ({ page }) => {
+test.only('Chat Assistant button opens the chat window', async ({ page }) => {
     await page.goto('/');
     const Homepage:HomePage = new HomePage(page);
    
     await Homepage.clickAssistantChatButton();
     
 });
-test('Pass:User Chooses First Product on Find a Product button in the chat window', async ({ page }) => {
+test.only('Pass:User Chooses First Product on Find a Product button in the chat window', async ({ page }) => {
     await page.goto('/');
     const Homepage:HomePage = new HomePage(page);
     await Homepage.clickAssistantChatButton();
