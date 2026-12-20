@@ -1,0 +1,8 @@
+{
+    "ValidProduct":{
+    "name":"hammer"
+},
+    "InvalidProduct":{
+    "name":"Burger"
+}
+}
