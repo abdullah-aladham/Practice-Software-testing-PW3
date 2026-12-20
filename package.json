@@ -18,7 +18,7 @@
   "homepage": "https://github.com/abdullah-aladham/Practice-Software-testing-PW3#readme",
   "devDependencies": {
     "@faker-js/faker": "^10.6.0",
-    "@playwright/test": "^1.59.1",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^25.6.0"
   }
 }
